@@ -158,4 +158,4 @@ Developer onboarding, local run flow, and all package commands are documented in
 
 ## License
 
-MIT License © 2026 AristoByte
+[MIT License](LICENSE) (see the license for the copyright notice).
