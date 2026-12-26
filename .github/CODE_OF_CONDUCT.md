@@ -32,11 +32,11 @@ Project maintainers have the right and responsibility to remove, edit, or reject
 
 ## Reporting
 
-If you are subject to or witness unacceptable behavior, please report it by contacting the project maintainers at **info@aristobyte.com**. All reports will be reviewed and investigated and will remain completely confidential.
+If you are subject to or witness unacceptable behavior, please report it by contacting the project maintainers at **conduct@aristobyte.com**. All reports will be reviewed and investigated and will remain completely confidential.
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement at **info@aristobyte.com**. All complaints will be reviewed and investigated and will result in a response that is deemed necessary and appropriate to the circumstances. The maintainers are obligated to maintain confidentiality with regard to the reporter of an incident. Further details of specific enforcement policies may be posted separately.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the community leaders responsible for enforcement at **conduct@aristobyte.com**. All complaints will be reviewed and investigated and will result in a response that is deemed necessary and appropriate to the circumstances. The maintainers are obligated to maintain confidentiality with regard to the reporter of an incident. Further details of specific enforcement policies may be posted separately.
 
 ## Scope
 
